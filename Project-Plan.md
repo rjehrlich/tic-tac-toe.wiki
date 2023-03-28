@@ -1,12 +1,12 @@
-# MVP - Bronze Plan
+## # MVP - Bronze Plan
 Wireframe:
-## HTML
+### ## HTML
 * 
-## CSS
+### ## CSS
 * 
-## Javascript
+### ## Javascript
 * 
 
-# MVP - Silver Plan
+## # MVP - Silver Plan
 
-# MVP - Gold Plan
+## # MVP - Gold Plan
