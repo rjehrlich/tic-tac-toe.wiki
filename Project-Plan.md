@@ -1,6 +1,6 @@
 ## MVP - Bronze Plan
 Wireframe:
-
+![](https://github.com/rjehrlich/tic-tac-toe/blob/88593425626fd908b1cd9da7a1bf89e678eca3bf/images/Frame%201.png)
 ### HTML
 * Page Header
 * Element for 3x3 table
