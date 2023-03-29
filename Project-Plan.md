@@ -24,5 +24,16 @@ Wireframe:
 * function to check which player won
 
 ## MVP - Silver Plan
+### HTML
+### CSS
+* Game themed after something
+* Flexbox or flexgrid for game board
+### Javascript
 
 ## MVP - Gold Plan
+### HTML
+### CSS
+* Fun player characters users can choose
+### Javascript
+* Animation that displays when someone wins
+* API?
