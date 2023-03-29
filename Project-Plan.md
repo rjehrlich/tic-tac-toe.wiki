@@ -10,15 +10,18 @@ Wireframe:
 * Footer
 ### CSS
 * Style for heading (h1)
-* Universal body styles (fonts, colors, etc)
+* Universal body styles (fonts, colors, center content, etc)
 * Style for game board
 * Style for the players' choice
 * Style for turn text/ functionality displayed
 * Style for reset button
 * basic footer style
 ### Javascript
-* Event listener for clicking in table square
-
+* Event listener for clicking in table squares
+* Variables for storing Players' input choice (X vs O)
+  * input choice converted to uppercase
+* function to play game & reset game
+* function to check which player won
 
 ## MVP - Silver Plan
 
